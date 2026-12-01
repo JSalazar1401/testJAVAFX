@@ -10,5 +10,5 @@
   fx:controller="com.ejemplo.controllers.MainController"
 >
   <Label text="Texto de prueba Uwu" />
-  <Button text="Tocame :3" onAction="#saludar" />
+  <Button text="Tocame :3" onAction="#goToProductsView" />
 </VBox>

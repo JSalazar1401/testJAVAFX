@@ -1,11 +1,14 @@
+/* Toda la base de tu aplicacion */
 .root {
     -fx-background-color: #f4f6f9;
     -fx-font-family: "Arial";
 }
+/* Esta clase afectara a todas las etiquetas Label que declares */
 .label {
     -fx-font-size: 40px;
     -fx-text-fill: #333333;
 }
+/* Esta clase afectara a todas las etiquetas Button que declares */
 .button {
     -fx-background-color: #2563eb;
     -fx-text-fill: white;

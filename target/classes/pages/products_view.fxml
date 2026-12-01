@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Agregar los puntos :C -->
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox
+    xmlns:fx="http://javafx.com/fxml"
+    fx:controller="com.ejemplo.controllers.ProductController"
+>
+    <Label text="Administrador de productos" />
+    <GridPane hgap="10" vgap="10">
+        <Label text="Nombre del producto" GridPane.rowIndex="0"/>
+        <TextField
+            fx:id="txtProductName"
+            GridPane.rowIndex="0"
+            GridPane.columnIndex="1"
+        />
+        <Label text="Precio del producto" GridPane.rowIndex="1"/>
+        <TextField
+            fx:id="txtPrice"
+            GridPane.rowIndex="1"
+            GridPane.columnIndex="1"
+        />
+        <Label text="Cantidad de stock" GridPane.rowIndex="2"/>
+        <TextField
+            fx:id="txtQuantity"
+            GridPane.rowIndex="2"
+            GridPane.columnIndex="1"
+        />
+    </GridPane>
+    <HBox>
+        <Button
+            text="Guardar"
+            onAction="#createProduct"
+        />
+        <Button
+            text="Actualizar"
+            onAction="#updateProduct"
+        />
+        <Button
+            text="Eliminar"
+            onAction="#deleteProduct"
+        />
+    </HBox>
+    <TableView
+        fx:id="productsTable"
+    >
+        <columns>
+            <TableColumn
+                fx:id="colId"
+                text="ID"
+                prefWidth="80"
+            />
+            <TableColumn
+                fx:id="colName"
+                text="Nombre"
+                prefWidth="250"
+            />
+            <TableColumn
+                fx:id="colPrice"
+                text="Precio"
+                prefWidth="150"
+            />
+            <TableColumn
+                fx:id="colQuantity"
+                text="Cantidad"
+                prefWidth="150"
+            />
+        </columns>
+    </TableView>
+</VBox>
